@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-salt="749320acd564304b8cadf0bc283c68fa" data-archive="482483406e377049ae521eeb0c964fed.bin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Family Archive</title>
+<style id="welcome">
+*{box-sizing:border-box}
+body{background:#faf8f1;color:#254d40;margin:0;font:16px/1.45 'Avenir Next',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:url(valley.png) center bottom/100% auto no-repeat;mix-blend-mode:multiply;opacity:.8}
+main{min-height:100svh;display:flex;align-items:center;flex-direction:column;padding:clamp(30px,8vh,100px) 22px 16vh;text-align:center}
+.oak{display:block;background:url(cameos.png) right bottom/400% 200%;mix-blend-mode:multiply;width:90px;height:90px;filter:sepia(.7) hue-rotate(93deg);opacity:.84}
+h1{margin:.1em 0 .2em;font:normal clamp(2.55rem,5vw,4rem)/1.12 Georgia,serif;letter-spacing:-.045em}
+.caption{margin:4px 0 30px;display:flex;align-items:center;gap:13px;color:#86642e;letter-spacing:.16em;font-size:.8rem;font-weight:600;text-transform:uppercase}
+.caption:before,.caption:after{content:"";width:38px;border-top:1px solid #b79d69}
+form{width:min(100%,370px);text-align:left}
+label{display:block;font-weight:600}
+.field{display:flex;align-items:stretch;margin:7px 0 17px;border-radius:8px;border:1px solid #9ca99c;background:#fffef9}
+input,button{font:inherit;color:inherit}
+input:not([type=checkbox]){border:0;min-width:0;flex:1;padding:14px;background:transparent;border-radius:8px;font-size:1.05rem}
+button{padding:0 14px;background:none;border:none;cursor:pointer;font-weight:600}
+button[type=submit]{color:#fff;background:#254d40;border-radius:8px;min-height:52px;width:100%;margin-top:22px;box-shadow:0 4px 8px #33483215;font-size:1.06rem}
+button[type=submit]:hover{background:#163d31}
+button:disabled{opacity:.7;cursor:wait}
+:focus-visible{outline:3px solid #ad783b;outline-offset:3px}
+.remember{display:flex;align-items:center;gap:10px;font-weight:400;cursor:pointer}
+input[type=checkbox]{width:19px;height:19px;accent-color:#254d40;margin:0}
+#message{margin:14px 0 0;text-align:center;color:#933718;background:#faf8f1;border-radius:5px}
+@media(max-width:740px){body:before{background-size:auto 55vh;background-position:24% bottom;opacity:.52;mask-image:linear-gradient(transparent 47%,black 85%)}}
+@media(max-height:700px){main{padding:20px 22px}.oak{width:68px;height:68px}.caption{margin-bottom:20px}body:before{opacity:.28}}
+</style>
+</head>
+<body>
+<main>
+<span class="oak" aria-hidden="true"></span>
+<h1>Family Archive</h1>
+<p class="caption">Private collection</p>
+<form method="post">
+<label for="pass">Family password</label>
+<div class="field"><input id="pass" type="password" required autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="message"><button type="button" id="reveal" aria-controls="pass">Show</button></div>
+<label class="remember"><input id="remember" type="checkbox">Remember this device for 30 days</label>
+<button type="submit" disabled>Open archive</button>
+<p id="message" role="alert"></p>
+<noscript>Please enable JavaScript to open the archive.</noscript>
+</form>
+</main>
+<script type="module" src="fd64170483a99242f154f24b9cc671b5.js"></script>
+</body>
+</html>

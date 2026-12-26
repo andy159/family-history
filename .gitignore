@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/valley.png
+!/docs/cameos.png
+!/docs/*.bin
+!/docs/*.js
